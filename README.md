@@ -34,15 +34,15 @@ State & City Data
 
 5. ✨ Features:
 
---> KPI Overview 
---> Regional Analysis
---> Sales Performance Analysis
---> Customer Segment Analysis
---> Payment Mode Analysis
---> Shipping Analysis
---> Product Analysis
---> Geographic Analysis
---> Interactive Filters
+- KPI Overview 
+- Regional Analysis
+- Sales Performance Analysis
+- Customer Segment Analysis
+- Payment Mode Analysis
+- Shipping Analysis
+- Product Analysis
+- Geographic Analysis
+- Interactive Filters
 
 6. 📈 Key Insights:
 
@@ -71,6 +71,8 @@ State & City Data
 - Geographic mapping helps identify high-performing states and cities.
 
 7. Screen Shot:
+
+https://github.com/Alekhya765/Super-store-sales-dashboard/blob/main/Superstore%20Saless%20dashboard.png
 
 
    
