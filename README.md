@@ -10,12 +10,12 @@ The Super Store Sales Dashboard is an interactive Power BI project that provides
 
 3. 🛠️ Tech Stack:
 
-i.   Power BI Desktop - Used to design and develop the interactive dashboard by creating reports, visualizations, and dashboard layouts
-ii.  Power Query - Used for data cleaning, transformation, and preparation before loading the data into the Power BI model.
-iii. DAX(Data Analysis Expressions) - Used to create custom measures and calculations such as Total Sales, Total Profit, Quantity.                 
-iv.  Data Modeling - Used to establish relationships between multiple tables and create an optimized data structure for analysis.
-v.   Data Visualization - Used to present business insights through KPI cards, bar charts, donut charts, line charts, and interactive dashboards.
-vi.  Microsoft Bing Maps - Used to visualize state-wise sales and profit distribution through geographical map-based analysis.
+- Power BI Desktop - Used to design and develop the interactive dashboard by creating reports, visualizations, and dashboard layouts
+- Power Query - Used for data cleaning, transformation, and preparation before loading the data into the Power BI model.
+- DAX(Data Analysis Expressions) - Used to create custom measures and calculations such as Total Sales, Total Profit, Quantity.                 
+- Data Modeling - Used to establish relationships between multiple tables and create an optimized data structure for analysis.
+- Data Visualization - Used to present business insights through KPI cards, bar charts, donut charts, line charts, and interactive dashboards.
+- Microsoft Bing Maps - Used to visualize state-wise sales and profit distribution through geographical map-based analysis.
 
 4. 📂 Data Source:
 
